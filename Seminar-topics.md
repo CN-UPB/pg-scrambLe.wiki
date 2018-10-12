@@ -1,4 +1,4 @@
-* Management and Orchestration Challenges in Network Functions Virtualization **Harshitha**
+* Management and Orchestration Challenges in Network Functions Virtualization **(Harshitha)**
 * Network Service Orchestration: A Survey
 * NFV: Security Threats and Best Practices **(Bargavi)**
 * Service Description in the NFV Revolution: Trends, Challenges and a Way Forward
