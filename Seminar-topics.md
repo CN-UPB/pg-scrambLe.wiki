@@ -2,7 +2,7 @@
 * Network Service Orchestration: A Survey
 * NFV: Security Threats and Best Practices **(Bargavi)**
 * Service Description in the NFV Revolution: Trends, Challenges and a Way Forward
-* Software-Defined Network Function Virtualization: A Survey
+* Software-Defined Network Function Virtualization: A Survey **(Arkajit)**
 * NFV: State of the Art, Challenges, and Implementation in Next Generation Mobile Networks (vEPC)
 * Dependability of the NFV Orchestrator: State of the Art and Research Challenges
 * Network Service Orchestration Standardization: A Technology Survey
