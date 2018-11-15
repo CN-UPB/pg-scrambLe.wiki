@@ -1,0 +1,8 @@
+1. Software-Defined Network Function Virtualization: A Survey (Arkajit)
+2. Network Service Orchestration Standardization: A Technology Survey (Ashwin)
+3. Management and Orchestration Challenges in Network Functions Virtualization (Harshitha)
+4. NFV: State of the Art, Challenges, and Implementation in Next Generation Mobile Networks (vEPC) (Vivek)
+5. Service Description in the NFV Revolution: Trends, Challenges and a Way Forward (Sanket)
+6. NFV: Security Threats and Best Practices (Bargavi)
+7. Dependability of the NFV Orchestrator: State of the Art and Research Challenges (Deeksha)
+8. Horizontal-Based Orchestration for Multi-Domain SFC in SDN/NFV-Enabled Satellite/Terrestrial Networks (Suheel)
