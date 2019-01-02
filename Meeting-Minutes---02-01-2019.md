@@ -9,19 +9,18 @@
 Discussed actions required to complete Technology review phase
 
 Team 1
+1. Add conclusion
+
+Team 2
+
+1. Convert to latex
+2. Add Conclusion
+
+Team 3
 
 1. Add missing steps
 2. Add Conclusion
 3. Add theoretical tools
-
-Team 2
-
-1. Add conclusion
-
-Team 3
-
-1. Convert to latex
-2. Add Conclusion
 
 ## 2. OSM Hackathon
 
