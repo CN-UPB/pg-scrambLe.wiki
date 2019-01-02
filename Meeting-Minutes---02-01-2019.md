@@ -4,9 +4,9 @@
 
 # Topics discussed
 
-## 1. Technology review phase Documentation finalization
+## 1. Technology review phase documentation finalization
 
-Discussed actions required to complete Technology review phase
+Discussed actions required to complete "Technology Review" phase
 
 Team 1
 1. Add conclusion
