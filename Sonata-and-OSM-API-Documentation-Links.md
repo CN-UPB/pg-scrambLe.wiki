@@ -5,3 +5,7 @@ More Information about the architecture is found here
 
 * OSM - https://osm.etsi.org/wikipub/index.php/Developer_HowTo_for_RO_Module#Directory_Organization
 * Sonata - https://github.com/sonata-nfv/son-mano-framework/wiki/Plugin-Manager
+
+
+***
+Issue link - https://github.com/CN-UPB/pg-scrambLe/issues/14
