@@ -1,6 +1,7 @@
 * OSM - https://osm.etsi.org/wikipub/images/2/24/Osm-r1-so-rest-api-guide.pdf
   * OSM NBI Project - https://osm.etsi.org/gitweb/?p=osm/NBI.git;a=blob;f=osm_nbi/tests/create-ping-pong.sh;h=47447a7e6e603c6087a4bdca109eebb3290108ec;hb=HEAD 
 * Sonata - https://sonata-nfv.github.io/tng-doc/?urls.primaryName=5GTANGO%20Catalogues%20API
+  * Sonata Gatekeeper - https://github.com/sonata-nfv/son-gkeeper/tree/master/son-gtkapi
 
 More Information about the architecture is found here
 
