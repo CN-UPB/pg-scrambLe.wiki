@@ -1,6 +1,6 @@
 # OSM
 
-* OSM NBI Project - https://osm.etsi.org/gitweb/?p=osm/NBI.git;a=blob;f=osm_nbi/tests/create-ping-pong.sh;h=47447a7e6e603c6087a4bdca109eebb3290108ec;hb=HEAD 
+* OSM NBI Project - https://osm.etsi.org/gitweb/?p=osm/NBI.git;a=tree;f=osm_nbi;hb=HEAD 
 
 * Old OSM document - https://osm.etsi.org/wikipub/images/2/24/Osm-r1-so-rest-api-guide.pdf
 
