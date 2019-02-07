@@ -4,7 +4,6 @@
 
 # Topics discussed
 
-## 1. 
 
 Team 1 - Working on an initial prototype.
 
