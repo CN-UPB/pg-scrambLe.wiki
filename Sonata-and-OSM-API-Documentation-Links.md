@@ -8,6 +8,7 @@
 # Sonata
 
 * Sonata Gatekeeper - https://github.com/sonata-nfv/son-gkeeper/tree/master/son-gtkapi
+* Sonata Routes - https://github.com/sonata-nfv/son-gkeeper/tree/master/son-gtkapi/routes
 * Sonata Usage doc - https://github.com/sonata-nfv/son-gkeeper/wiki/Usage-documentation
 * 5G Tango Swagger Reference - https://sonata-nfv.github.io/tng-doc/?urls.primaryName=5GTANGO%20Catalogues%20API
 
