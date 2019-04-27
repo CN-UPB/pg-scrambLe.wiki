@@ -20,12 +20,12 @@ Ashwin to contribute for plugin development
 **Participants**
 
 > - [x] Arkajit
-> - [] Ashwin
+> - Ashwin
 > - [x] Harshitha
 > - [x] Deeksha
 > - [x] Vivek
 > - [x] Sanket
-> - [] Bhargavi
+> - Bhargavi
 > - [x] Suheel 
 
 > - [x] Sevil
