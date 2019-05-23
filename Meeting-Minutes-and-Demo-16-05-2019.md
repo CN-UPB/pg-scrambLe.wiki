@@ -8,7 +8,7 @@
 3. Discussion and distribution of upcoming tasks.
 4. Re-shuffling of work package groups based of remaining tasks.
 
-## 1. 
+ 
 
 Task Assignment:
 1. Shifting the scramble logic from plugin to slm in Pishahang -- Arkajit, Sanket
