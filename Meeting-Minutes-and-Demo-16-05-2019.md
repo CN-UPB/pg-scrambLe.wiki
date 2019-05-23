@@ -1,4 +1,4 @@
-**Date & Time** - 16/05/2019 12:30 - 13:30  **|** **Type** - Supervisor meeting and Demo **
+**Date & Time** - 16/05/2019 12:30 - 13:30  **|** **Type** - Supervisor meeting and Demo 
 
 ***
 
