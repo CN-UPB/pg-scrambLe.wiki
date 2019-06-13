@@ -2,9 +2,9 @@
 
 # Topics discussed
 
-## 1. 
+ 
 
-Team 1
+## Team 1
 
 Arkajit - Continuing to working on SLM Plugin & Translator documentation.
 
@@ -12,14 +12,14 @@ Suheel - Creation of NSDs/VNFDs for final demo, translation of juju charm to SSM
 
 Vivek - Continuing to work on Sonata GUI, SSM and FSM for scramble.
 
-Team 2
+## Team 2
 
 Sanket -  Continuing to working on boiler-plate plugin for SLM.
 
 Harshitha - Continuing to work on an assigned task for refactoring splitter code.
 
 
-Team 3
+## Team 3
 
 Presentation on initial results on load experiments for SONATA & OSM.
 
